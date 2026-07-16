@@ -1,0 +1,11 @@
+name = "weiflycc-actors"
+main = "src/index.ts"
+compatibility_date = "2025-10-11"
+
+[[durable_objects.bindings]]
+name = "CC01"
+class_name = "CC01Actor"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["CC01Actor"]
